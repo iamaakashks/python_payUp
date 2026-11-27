@@ -20,5 +20,5 @@ total_bill = 885
 
 print(f"we had party with number of members: {number_of_members}, the total bill came: {total_bill} and my party was: {my_party}")
 
-# variable names can't be reserved words in python, something like: 'print', 'if', 'for', all these are reserved word
+# variable names cannot be a reserved words in python, something like: 'print', 'if', 'for', all these are reserved word
 # to avoid the reserved words and to understand the varibale name in future, keep the variable name descriptive in snake_format, something like: total_spent_on_meghalaya_trip, birthday_party, first_name
