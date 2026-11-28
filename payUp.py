@@ -65,17 +65,41 @@
 # print()
 # print(f"Each person must PayUp: ${total_per_person}")
 
-#version04 (format floats inside f-strings)
+# #version04 (format floats inside f-strings)
+# event = input("What was the event? ")
+# cost = float(input("How much was the cost? ")) 
+# service_charge = int(input("Was ther a tip or service charge? (Enter a whole number, eg. 20 for 20%) "))
+# group_size = int(input("How many people were in your group? "))
+
+# service_charge_total = cost*(service_charge/100)
+# grand_total = cost + service_charge_total
+# total_per_person = grand_total/group_size
+
+# print("Welcom to PayUp!")
+# print()
+# print(f"Here's the breakdown for {event}")
+# print()
+# print(f"Cost: {round(cost, 2)}")
+# print(f"Service Charge: {service_charge_total:.2f}")
+# print(f"Group size: {group_size}")
+# print(f"Grand total: {grand_total:.2f}")
+# print()
+# print(f"Each person must PayUp: ${round(total_per_person,2)}")
+
+
+
+#version05 (final finishing)
+print("Welcom to PayUp!")
+
 event = input("What was the event? ")
 cost = float(input("How much was the cost? ")) 
-service_charge = int(input("Was ther a tip or service charge? (Enter a whole number, eg. 20 for 20%) "))
+service_charge = int(input("Was ther a tip or service charge? (Enter a whole number, eg. 20 for 20%) ").strip("%"))
 group_size = int(input("How many people were in your group? "))
 
 service_charge_total = cost*(service_charge/100)
 grand_total = cost + service_charge_total
 total_per_person = grand_total/group_size
 
-print("Welcom to PayUp!")
 print()
 print(f"Here's the breakdown for {event}")
 print()
